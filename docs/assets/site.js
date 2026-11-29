@@ -1,8 +1,8 @@
 // Shared page furniture for the logic docs: the contents column, the theme
 // switch and the code boxes. Add each topic page to PAGES as it is written.
 
-import * as A from "./logic.js?v=5907d28f09";
-import { mountRunboxes } from "./runbox.js?v=5907d28f09";
+import * as A from "./logic.js?v=49d6fde482";
+import { mountRunboxes } from "./runbox.js?v=49d6fde482";
 
 export { A };
 
